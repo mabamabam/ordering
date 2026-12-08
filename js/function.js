@@ -114,6 +114,7 @@ document.addEventListener("DOMContentLoaded", function(){
             {unsold: "images/white/126.jpg"},
             {unsold: "images/white/4.jpg"},
             {unsold: "images/black/79.jpg"},
+            {unsold: "images/white/168.webp"},
         ];
 
         function renderGallery() {
