@@ -93,6 +93,7 @@ document.addEventListener("DOMContentLoaded", function(){
             {unsold: "images/white/134.webp"},
             {unsold: "images/red/127.webp"},
             {unsold: "images/red/165.webp"},
+            {unsold: "images/red/169.webp"},
             {unsold: "images/red/112.jpg"},
             {unsold: "images/red/121.jpg"},
             {unsold: "images/red/30.jpg"},
