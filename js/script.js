@@ -61,6 +61,8 @@
   const BOOKS_DATA = [
     // { title: "새벽이 드는 창가에", author: "IZE", spine: 20, color: "#222222", image: "archive(2)/1.webp", context: "커미션 | A5" },
     // { title: "검푸른 장막 너머로", author: "IZE", spine: 20, color: "#222222", image: "archive(2)/1.webp", context: "커미션 | A5" },
+    { title: "Respawn Love", author: "룰즈", spine: 22, color: "#222222", image: "archive(2)/72.webp", context: "레디메이드 | A5 | 책날개" },
+    { title: "환상 속의 그대", author: "대상", spine: 21, color: "#ddff4d", image: "archive(2)/71.webp", context: "레디메이드 | A5" },
     { title: "The black elephant", author: "몬자", spine: 23, color: "#ddff4d", image: "archive(2)/70.webp", context: "레디메이드 | A5" },
     { title: "잠들 수 있는 새벽으로", author: "목가", spine: 20, color: "#222222", image: "archive(2)/69.webp", context: "커미션 | A5" },
     { title: "추락의 파편", author: "사모/이재", spine: 26, color: "#ddff4d", image: "archive(2)/67.webp", context: "레디메이드 | A5 | 하드커버" },
@@ -120,6 +122,7 @@
 
   // 2) 중철제본
   const JECHEOL_DATA = [
+    { title: "사랑은 빨아서 쓰세요", author: "56", spine: 20, color: "#ddff4d", image: "archive(2)/73.webp", context: "레디메이드 | A5 | 중철" },
     { title: "후카츠 카즈나리 실종 사건", author: "비터", spine: 20, color: "#ddff4d", image: "archive(2)/68.webp", context: "레디메이드 | B6 | 중철" },
     { title: "상실", author: "일비", spine: 20, color: "#ddff4d", image: "archive(2)/63.webp", context: "레디메이드 | B6 | 중철" },
     { title: "Afterimage", author: "403", spine: 20, color: "#ddff4d", image: "archive(2)/53.webp", context: "레디메이드 | A5 | 중철" },
